@@ -1,0 +1,468 @@
+html, body {
+    overflow-x: auto;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    color: #555;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"], select, textarea, input[type="url"] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.create-btn {
+    background-color: #2196F3;
+}
+
+.create-btn:hover {
+    background-color: #1976D2;
+}
+
+.view-btn {
+    background-color: #2196F3;
+    margin-top: 15px;
+}
+
+.view-btn:hover {
+    background-color: #1976D2;
+}
+
+.submit-btn {
+    background-color: #4CAF50;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.success {
+    background-color: #dff0d8;
+    color: #3c763d;
+    border: 1px solid #d6e9c6;
+}
+
+.error {
+    background-color: #f2dede;
+    color: #a94442;
+    border: 1px solid #ebccd1;
+}
+
+/* --------------------- */
+/* Стили для таблиц      */
+/* --------------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-top: 20px;
+    border-radius: 8px;
+    min-width: 1500px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2196F3;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #1976D2;
+}
+
+.edit-btn, .save-btn, .delete-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #45a049;
+}
+
+.save-btn {
+    background-color: #2196F3;
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #1976D2;
+}
+
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+.photo-link {
+    color: #2196F3;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+.photo-link:hover {
+    text-decoration: underline;
+}
+
+.editable {
+    padding: 5px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.editing {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.action-buttons {
+    white-space: nowrap;
+}
+
+/* --------------------- */
+/* Адаптивный дизайн     */
+/* --------------------- */
+
+@media screen and (max-width: 1024px) {
+    body {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .action-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .action-buttons button,
+    .action-buttons form {
+        width: 100%;
+        margin: 2px 0;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .back-btn {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+}
+
+/* --------------------- */
+/* Кнопка сворачивания   */
+/* --------------------- */
+.toggle-btn {
+    background: none;
+    border: none;
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 0 5px;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+.toggle-btn.collapsed {
+    transform: rotate(-90deg);
+}
+
+legend {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.fieldset-content {
+    transition: max-height 0.3s ease-out;
+    overflow: hidden;
+    max-height: 2000px;
+}
+
+.fieldset-content.collapsed {
+    max-height: 0;
+}
+
+.button-group {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.button-group form {
+    margin: 0;
+    padding: 0;
+}
+
+.button-group button {
+    margin: 0;
+}
+
+.second-case-highlight {
+    background-color: #ffcccc !important;
+}
+
+.table-wrapper {
+    margin-top: 20px;
+}
+
+.photo-cell .photo-link {
+    color: #2196F3;
+    text-decoration: none;
+}
+
+.photo-cell.editing .photo-link {
+    display: none;
+}
+
+.photo-cell.editing::before {
+    content: attr(data-original-url);
+}
+
+/* Стили для модального окна и настройки колонок */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    overflow-y: auto;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.settings-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 10px 0;
+    transition: background-color 0.3s;
+}
+
+.settings-btn:hover {
+    background-color: #45a049;
+}
+
+.apply-btn, .close-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.apply-btn {
+    background-color: #4CAF50;
+    margin-right: 10px;
+}
+
+.apply-btn:hover {
+    background-color: #45a049;
+}
+
+.close-btn {
+    background-color: #f44336;
+}
+
+.close-btn:hover {
+    background-color: #da190b;
+}
+
+#columnCheckboxes {
+    margin: 20px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+#columnCheckboxes label {
+    display: inline-block;
+    margin: 5px 0;
+    padding: 5px;
+    user-select: none;
+}
+
+#columnCheckboxes input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+@media screen and (max-width: 600px) {
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+        padding: 15px;
+    }
+
+    #columnCheckboxes {
+        grid-template-columns: 1fr;
+    }
+}
+
+.reset-settings-btn {
+    background-color: #f44336;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 10px 0 10px 10px;
+    transition: background-color 0.3s;
+}
+
+.reset-settings-btn:hover {
+    background-color: #da190b;
+}
+
+
+.table-summary {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #333;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: inline-block;
+}
+
+.table-summary span {
+    color: #4CAF50;
+    margin-left: 5px;
+}

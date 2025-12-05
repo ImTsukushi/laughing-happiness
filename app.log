@@ -1,0 +1,1128 @@
+2024-12-13 13:08:58,048 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:09:01,029 INFO Найден макет: 'Обложка темно-синяя'
+2024-12-13 13:09:01,032 INFO Найден макет: 'ФИО ТП'
+2024-12-13 13:09:01,034 INFO Найден макет: 'Одно фото, одна ТТ'
+2024-12-13 13:09:01,038 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:01,367 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2024-12-13 13:09:01,537 INFO Найден макет: 'Одно фото, две ТТ'
+2024-12-13 13:09:01,541 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:01,815 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2024-12-13 13:09:02,024 INFO Найден макет: 'Одно фото, три ТТ'
+2024-12-13 13:09:02,028 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:02,303 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2024-12-13 13:09:02,504 INFO Найден макет: 'Два фото, одна ТТ'
+2024-12-13 13:09:02,507 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:02,773 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2024-12-13 13:09:02,932 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:03,205 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2024-12-13 13:09:03,358 INFO Найден макет: 'Два фото, две ТТ'
+2024-12-13 13:09:03,361 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:03,815 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2024-12-13 13:09:06,301 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:06,301 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:06,302 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:06,302 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:06,302 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:06,302 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:06,308 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:06,689 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2024-12-13 13:09:09,077 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:09,078 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:09,078 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:09,078 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:09,078 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:09,078 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:09,084 INFO Найден макет: 'Два фото, четыре ТТ'
+2024-12-13 13:09:09,087 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:09,479 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2024-12-13 13:09:11,234 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:11,234 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:11,234 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:11,234 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:11,235 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:11,235 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:11,239 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:11,511 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2024-12-13 13:09:11,683 INFO Найден макет: 'Четыре фото, две ТТ'
+2024-12-13 13:09:11,687 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:12,081 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2024-12-13 13:09:13,832 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:13,832 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:13,832 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:13,832 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:13,833 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:13,833 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:13,837 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:14,226 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2024-12-13 13:09:16,130 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:16,131 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:16,131 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:16,131 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:16,131 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:16,132 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:16,137 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:16,528 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2024-12-13 13:09:18,392 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:18,393 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:18,393 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:18,393 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:18,393 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:18,393 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:18,398 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:18,791 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2024-12-13 13:09:20,765 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:20,765 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:20,765 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:20,765 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:20,766 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:20,766 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:20,770 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2024-12-13 13:09:20,774 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:21,146 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2024-12-13 13:09:22,946 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:22,946 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:22,946 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:22,947 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:22,947 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:22,947 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:22,951 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:23,336 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2024-12-13 13:09:25,096 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:25,096 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:25,097 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:25,097 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:25,097 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:25,097 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:25,101 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:25,502 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2024-12-13 13:09:27,897 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:27,897 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:27,898 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:27,898 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:27,898 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:27,898 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:27,903 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:28,292 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2024-12-13 13:09:30,890 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:30,890 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:30,891 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:30,891 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:30,891 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:30,891 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:30,896 INFO Найден макет: 'Восемь фото, две ТТ'
+2024-12-13 13:09:30,899 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:31,279 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/327721f3-d24b-45f5-acd2-9bbe20a0f19c/1_4_92_6_90_1733734124 HTTP/11" 200 1887499
+2024-12-13 13:09:33,936 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:33,936 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:33,936 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:33,937 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:33,937 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:33,937 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:33,941 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:34,327 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/327721f3-d24b-45f5-acd2-9bbe20a0f19c/2_14_91_6_90_1733734127 HTTP/11" 200 1732968
+2024-12-13 13:09:37,098 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:37,098 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:37,099 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:37,099 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:37,099 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:37,099 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:37,104 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:37,482 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/327721f3-d24b-45f5-acd2-9bbe20a0f19c/3_20_93_6_90_1733734135 HTTP/11" 200 1663678
+2024-12-13 13:09:40,287 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:40,287 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:40,288 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:40,288 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:40,288 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:40,288 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:40,293 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:40,617 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/78450c29-6462-451b-9a3e-c6a17c859d48.jpg HTTP/11" 200 277759
+2024-12-13 13:09:40,783 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:41,070 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/ca869c4f-e07a-4dc0-b3ff-fa39a21a651d.jpg HTTP/11" 200 189748
+2024-12-13 13:09:41,211 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:41,601 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/1aa3ed26-5e65-465b-b19f-d2f58436732b/3_5_90_6_90_1733766047 HTTP/11" 200 1617916
+2024-12-13 13:09:44,110 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:44,110 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:44,110 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:44,111 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:44,111 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:44,111 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:44,116 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-13 13:09:44,507 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/1aa3ed26-5e65-465b-b19f-d2f58436732b/4_29_92_6_90_1733766051 HTTP/11" 200 1580775
+2024-12-13 13:09:47,078 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:47,079 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:47,079 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:47,079 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:47,079 DEBUG STREAM b'IHDR' 16 13
+2024-12-13 13:09:47,079 DEBUG STREAM b'IDAT' 41 65536
+2024-12-13 13:09:47,084 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-13 13:09:47,354 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/523e5a40-8dab-4e1f-98e6-8d8b60e0084c.jpg HTTP/11" 200 413129
+2024-12-13 13:09:51,475 INFO Презентация успешно создана!
+2024-12-13 13:19:20,761 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:20:18,631 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:23:17,515 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:24:32,596 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:35:28,553 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:49:30,542 INFO Serving on http://127.0.0.1:5000
+2024-12-13 13:50:13,393 INFO Serving on http://127.0.0.1:5000
+2024-12-24 10:19:58,900 INFO Serving on http://127.0.0.1:5000
+2024-12-24 10:24:15,932 INFO Serving on http://127.0.0.1:5000
+2024-12-24 13:36:54,895 INFO Serving on http://127.0.0.1:5000
+2024-12-24 13:42:59,172 INFO Serving on http://127.0.0.1:5000
+2024-12-24 13:43:01,292 ERROR Ошибка при загрузке данных
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 751, in view_data
+    return render_template('view_data.html', data=data.to_dict('records'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 1304, in render
+    self.environment.handle_exception()
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\jinja2\environment.py", line 939, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\templates\view_data.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\templates\base.html", line 10, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\templates\view_data.html", line 50, in block 'content'
+    <form method="POST" action="{{ url_for('toggle_second_case', index=loop.index0) }}">
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'toggle_second_case' with values ['index']. Did you mean 'view_data' instead?
+2024-12-24 13:47:32,135 INFO Serving on http://127.0.0.1:5000
+2024-12-24 13:47:45,535 INFO Serving on http://127.0.0.1:5000
+2024-12-24 13:48:39,523 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:02:39,204 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:17:57,401 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:26:21,069 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:29:22,371 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:30:16,269 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:32:32,972 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:35:02,952 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:35:06,165 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 824, in update_row
+    df.at[index, 'NeedSecondCase'] = 1 if need_second_case_value else 0
+                                          ^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'need_second_case_value' is not defined
+2024-12-24 14:35:55,554 INFO Serving on http://127.0.0.1:5000
+2024-12-24 14:53:53,514 INFO Serving on http://127.0.0.1:5000
+2024-12-24 15:13:28,861 INFO Serving on http://127.0.0.1:5000
+2024-12-24 15:16:51,148 INFO Serving on http://127.0.0.1:5000
+2024-12-24 16:09:44,808 INFO Serving on http://127.0.0.1:5000
+2024-12-24 16:10:03,827 INFO Serving on http://127.0.0.1:5000
+2024-12-24 16:10:21,416 INFO Найден макет: 'Обложка темно-синяя'
+2024-12-24 16:10:21,420 INFO Найден макет: 'ФИО ТП'
+2024-12-24 16:10:21,422 INFO Найден макет: 'Одно фото, одна ТТ'
+2024-12-24 16:10:21,426 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:10:21,965 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2024-12-24 16:10:22,202 INFO Найден макет: 'Одно фото, две ТТ'
+2024-12-24 16:10:22,205 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:10:22,707 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2024-12-24 16:10:22,966 INFO Найден макет: 'Одно фото, три ТТ'
+2024-12-24 16:10:22,970 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:10:23,411 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2024-12-24 16:10:23,663 INFO Найден макет: 'Два фото, одна ТТ'
+2024-12-24 16:10:23,666 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:10:24,121 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2024-12-24 16:10:24,344 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:10:24,743 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2024-12-24 16:10:24,950 INFO Найден макет: 'Два фото, две ТТ'
+2024-12-24 16:10:24,953 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:25,732 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2024-12-24 16:10:28,330 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:28,331 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:28,331 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:28,331 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:28,331 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:28,331 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:28,337 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:28,904 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2024-12-24 16:10:31,305 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:31,306 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:31,306 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:31,306 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:31,307 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:31,307 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:31,311 INFO Найден макет: 'Два фото, четыре ТТ'
+2024-12-24 16:10:31,315 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:31,874 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2024-12-24 16:10:33,620 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:33,621 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:33,621 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:33,621 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:33,621 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:33,622 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:33,626 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:10:34,109 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2024-12-24 16:10:34,330 INFO Найден макет: 'Четыре фото, две ТТ'
+2024-12-24 16:10:34,333 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:34,923 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2024-12-24 16:10:36,723 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:36,723 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:36,724 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:36,724 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:36,724 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:36,724 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:36,728 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:37,291 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2024-12-24 16:10:39,224 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:39,224 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:39,225 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:39,225 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:39,225 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:39,225 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:39,230 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:39,790 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2024-12-24 16:10:41,674 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:41,674 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:41,675 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:41,675 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:41,675 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:41,675 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:41,679 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:42,203 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2024-12-24 16:10:44,241 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:44,242 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:44,242 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:44,243 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:44,243 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:44,243 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:44,247 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2024-12-24 16:10:44,251 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:44,828 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2024-12-24 16:10:46,629 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:46,629 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:46,630 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:46,630 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:46,630 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:46,630 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:46,634 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:47,341 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2024-12-24 16:10:49,152 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:49,152 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:49,152 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:49,153 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:49,153 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:49,153 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:49,157 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:49,737 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2024-12-24 16:10:52,194 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:52,194 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:52,195 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:52,195 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:52,195 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:52,195 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:52,201 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:52,746 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2024-12-24 16:10:55,341 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:55,341 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:55,342 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:55,342 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:55,342 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:55,342 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:55,347 INFO Найден макет: 'Восемь фото, две ТТ'
+2024-12-24 16:10:55,350 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:56,071 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/327721f3-d24b-45f5-acd2-9bbe20a0f19c/1_4_92_6_90_1733734124 HTTP/11" 200 1887499
+2024-12-24 16:10:58,766 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:58,767 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:58,767 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:58,767 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:58,767 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:10:58,767 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:10:58,773 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:10:59,423 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/327721f3-d24b-45f5-acd2-9bbe20a0f19c/2_14_91_6_90_1733734127 HTTP/11" 200 1732968
+2024-12-24 16:11:02,217 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:02,218 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:02,218 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:02,218 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:02,219 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:02,219 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:02,224 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:11:02,817 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/327721f3-d24b-45f5-acd2-9bbe20a0f19c/3_20_93_6_90_1733734135 HTTP/11" 200 1663678
+2024-12-24 16:11:05,623 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:05,623 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:05,624 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:05,624 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:05,624 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:05,624 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:05,629 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:11:06,103 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/78450c29-6462-451b-9a3e-c6a17c859d48.jpg HTTP/11" 200 277759
+2024-12-24 16:11:06,305 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:11:06,750 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/ca869c4f-e07a-4dc0-b3ff-fa39a21a651d.jpg HTTP/11" 200 189748
+2024-12-24 16:11:06,927 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:11:07,501 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/1aa3ed26-5e65-465b-b19f-d2f58436732b/3_5_90_6_90_1733766047 HTTP/11" 200 1617916
+2024-12-24 16:11:10,057 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:10,057 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:10,058 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:10,058 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:10,058 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:10,058 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:10,063 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2024-12-24 16:11:10,656 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/1aa3ed26-5e65-465b-b19f-d2f58436732b/4_29_92_6_90_1733766051 HTTP/11" 200 1580775
+2024-12-24 16:11:13,289 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:13,290 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:13,290 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:13,290 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:13,290 DEBUG STREAM b'IHDR' 16 13
+2024-12-24 16:11:13,291 DEBUG STREAM b'IDAT' 41 65536
+2024-12-24 16:11:13,296 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2024-12-24 16:11:13,741 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/523e5a40-8dab-4e1f-98e6-8d8b60e0084c.jpg HTTP/11" 200 413129
+2024-12-24 16:11:17,926 INFO Презентация успешно создана!
+2024-12-25 15:49:05,069 INFO Serving on http://127.0.0.1:5000
+2024-12-25 15:59:48,996 INFO Serving on http://127.0.0.1:5000
+2024-12-25 16:00:09,892 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 804, in update_row
+    need_second_case_value = True if str(data['Нужно найти второй случай']).lower() in ['true', '1', 'yes'] else False
+                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Нужно найти второй случай'
+2024-12-25 16:00:11,846 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 804, in update_row
+    need_second_case_value = True if str(data['Нужно найти второй случай']).lower() in ['true', '1', 'yes'] else False
+                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Нужно найти второй случай'
+2024-12-25 16:00:14,688 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 804, in update_row
+    need_second_case_value = True if str(data['Нужно найти второй случай']).lower() in ['true', '1', 'yes'] else False
+                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Нужно найти второй случай'
+2024-12-25 16:00:19,288 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 804, in update_row
+    need_second_case_value = True if str(data['Нужно найти второй случай']).lower() in ['true', '1', 'yes'] else False
+                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Нужно найти второй случай'
+2024-12-25 16:01:06,288 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 807, in update_row
+    df.to_excel(EXCEL_FILE, index=False)
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\generic.py", line 2417, in to_excel
+    formatter.write(
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+             ^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\excel\_xlsxwriter.py", line 204, in __init__
+    super().__init__(
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\excel\_base.py", line 1246, in __init__
+    self._handles = get_handle(
+                    ^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Данные для презентации\\data.xlsx'
+2024-12-25 16:01:37,442 INFO Serving on http://127.0.0.1:5000
+2024-12-25 16:01:41,595 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 804, in update_row
+    need_second_case_value = True if str(data['Нужно найти второй случай']).lower() in ['true', '1', 'yes'] else False
+                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Нужно найти второй случай'
+2024-12-25 16:02:19,395 INFO Serving on http://127.0.0.1:5000
+2024-12-25 16:02:25,941 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 804, in update_row
+    need_second_case_value = True if str(data['Нужно найти второй случай']).lower() in ['true', '1', 'yes'] else False
+                                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'Нужно найти второй случай'
+2024-12-25 16:05:17,700 INFO Serving on http://127.0.0.1:5000
+2024-12-25 16:06:29,526 INFO Serving on http://127.0.0.1:5000
+2024-12-25 16:07:38,432 INFO Serving on http://127.0.0.1:5000
+2024-12-25 16:09:42,124 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:34:45,140 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:35:44,296 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:47:44,741 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:51:04,226 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:52:44,961 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:53:32,860 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:55:14,206 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:55:54,469 INFO Serving on http://127.0.0.1:5000
+2024-12-26 09:58:25,846 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:05:22,194 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:15:47,847 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:20:49,260 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:22:51,203 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:25:16,754 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:37:53,794 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:44:16,524 INFO Serving on http://127.0.0.1:5000
+2024-12-26 10:44:53,357 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 10:44:56,731 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 10:45:31,624 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 11:00:54,620 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 11:00:59,077 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 11:15:11,754 INFO Serving on http://127.0.0.1:5000
+2024-12-26 11:15:24,383 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 11:15:44,190 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 815, in update_row
+    df.at[index, 'Image3Path'] = data['Фото в ТТ №3']
+                                 ~~~~^^^^^^^^^^^^^^^^
+KeyError: 'Фото в ТТ №3'
+2024-12-26 11:21:27,884 INFO Serving on http://127.0.0.1:5000
+2024-12-26 11:26:18,529 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:36:00,307 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:41:04,638 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:42:32,651 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:45:01,052 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:49:37,546 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:51:35,986 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:51:51,887 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:52:27,673 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:52:56,225 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:57:22,991 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:58:15,201 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:58:55,334 INFO Serving on http://127.0.0.1:5000
+2024-12-26 12:59:48,699 INFO Serving on http://127.0.0.1:5000
+2025-01-09 13:08:10,796 INFO Serving on http://127.0.0.1:5000
+2025-01-10 09:58:19,847 INFO Serving on http://127.0.0.1:5000
+2025-01-10 09:59:01,970 INFO Serving on http://127.0.0.1:5000
+2025-01-10 10:03:53,745 INFO Serving on http://127.0.0.1:5000
+2025-01-10 10:23:44,595 INFO Serving on http://127.0.0.1:5000
+2025-01-10 10:40:07,767 INFO Serving on http://127.0.0.1:5000
+2025-01-10 11:04:36,670 INFO Serving on http://127.0.0.1:5000
+2025-01-10 11:05:22,793 INFO Найден макет: 'Обложка темно-синяя'
+2025-01-10 11:05:22,796 INFO Найден макет: 'ФИО ТП'
+2025-01-10 11:05:22,799 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 11:05:22,803 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 11:05:23,329 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2025-01-10 11:05:23,576 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 11:05:23,580 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 11:05:24,065 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2025-01-10 11:05:24,329 INFO Найден макет: 'Одно фото, три ТТ'
+2025-01-10 11:05:24,332 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 11:05:24,780 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2025-01-10 11:05:25,062 INFO Найден макет: 'Два фото, одна ТТ'
+2025-01-10 11:05:25,064 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 11:05:25,492 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2025-01-10 11:05:25,706 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 11:05:26,150 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2025-01-10 11:05:26,341 INFO Найден макет: 'Два фото, две ТТ'
+2025-01-10 11:05:26,344 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:26,958 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2025-01-10 11:05:29,445 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:29,445 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:29,446 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:29,446 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:29,446 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:29,446 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:29,451 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:29,935 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2025-01-10 11:05:32,324 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:32,324 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:32,325 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:32,325 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:32,325 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:32,325 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:32,330 INFO Найден макет: 'Два фото, четыре ТТ'
+2025-01-10 11:05:32,334 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:32,814 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2025-01-10 11:05:34,549 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:34,550 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:34,551 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:34,551 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:34,551 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:34,551 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:34,556 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 11:05:34,964 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2025-01-10 11:05:35,182 INFO Найден макет: 'Четыре фото, две ТТ'
+2025-01-10 11:05:35,185 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:35,702 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2025-01-10 11:05:37,443 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:37,444 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:37,444 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:37,444 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:37,444 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:37,444 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:37,448 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:37,861 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2025-01-10 11:05:39,714 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:39,714 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:39,714 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:39,715 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:39,715 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:39,715 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:39,719 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:40,305 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2025-01-10 11:05:42,154 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:42,154 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:42,155 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:42,155 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:42,155 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:42,155 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:42,160 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:42,607 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2025-01-10 11:05:44,588 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:44,588 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:44,589 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:44,589 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:44,589 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:44,589 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:44,593 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2025-01-10 11:05:44,597 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:45,096 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2025-01-10 11:05:46,854 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:46,854 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:46,854 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:46,855 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:46,855 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:46,855 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:46,859 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:47,295 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2025-01-10 11:05:49,053 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:49,053 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:49,054 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:49,054 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:49,054 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:49,054 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:49,058 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:49,562 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2025-01-10 11:05:51,951 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:51,952 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:51,952 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:51,952 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:51,953 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:51,953 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:51,957 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 11:05:52,420 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2025-01-10 11:05:55,003 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:55,004 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:55,004 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:55,004 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:55,004 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 11:05:55,005 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 11:05:55,010 INFO Найден макет: 'Восемь фото, две ТТ'
+2025-01-10 11:05:55,012 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,013 ERROR Не удалось добавить изображение 1 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,013 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,013 ERROR Не удалось добавить изображение 2 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,013 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,013 ERROR Не удалось добавить изображение 3 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,013 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,014 ERROR Не удалось добавить изображение 4 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,014 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,014 ERROR Не удалось добавить изображение 5 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,014 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,014 ERROR Не удалось добавить изображение 6 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,014 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,014 ERROR Не удалось добавить изображение 7 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:55,015 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 11:05:55,015 ERROR Не удалось добавить изображение 8 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 11:05:57,370 INFO Презентация успешно создана!
+2025-01-10 11:08:09,779 INFO Serving on http://127.0.0.1:5000
+2025-01-10 13:51:29,189 INFO Serving on http://127.0.0.1:5000
+2025-01-10 13:51:31,767 INFO Найден макет: 'Обложка темно-синяя'
+2025-01-10 13:51:31,770 INFO Найден макет: 'ФИО ТП'
+2025-01-10 13:51:31,773 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 13:51:31,776 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 13:51:32,371 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2025-01-10 13:51:32,579 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 13:51:32,582 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 13:51:32,950 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2025-01-10 13:51:33,253 INFO Найден макет: 'Одно фото, три ТТ'
+2025-01-10 13:51:33,257 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 13:51:33,717 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2025-01-10 13:51:33,979 INFO Найден макет: 'Два фото, одна ТТ'
+2025-01-10 13:51:33,982 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 13:51:34,420 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2025-01-10 13:51:34,633 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 13:51:35,071 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2025-01-10 13:51:35,273 INFO Найден макет: 'Два фото, две ТТ'
+2025-01-10 13:51:35,276 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:35,951 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2025-01-10 13:51:38,435 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:38,436 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:38,437 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:38,437 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:38,437 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:38,437 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:38,442 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:38,939 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2025-01-10 13:51:41,364 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:41,364 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:41,364 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:41,364 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:41,365 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:41,365 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:41,369 INFO Найден макет: 'Два фото, четыре ТТ'
+2025-01-10 13:51:41,373 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:41,988 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2025-01-10 13:51:43,718 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:43,718 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:43,719 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:43,719 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:43,719 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:43,719 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:43,723 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 13:51:44,132 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2025-01-10 13:51:44,350 INFO Найден макет: 'Четыре фото, две ТТ'
+2025-01-10 13:51:44,353 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:44,869 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2025-01-10 13:51:46,610 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:46,610 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:46,610 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:46,610 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:46,611 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:46,611 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:46,615 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:47,173 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2025-01-10 13:51:49,048 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:49,048 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:49,049 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:49,049 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:49,049 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:49,049 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:49,053 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:49,586 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2025-01-10 13:51:51,451 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:51,451 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:51,451 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:51,451 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:51,452 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:51,452 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:51,457 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:51,971 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2025-01-10 13:51:54,054 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:54,054 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:54,054 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:54,055 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:54,055 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:54,055 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:54,059 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2025-01-10 13:51:54,063 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:54,592 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2025-01-10 13:51:56,353 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:56,353 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:56,354 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:56,354 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:56,354 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:56,354 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:56,359 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:56,907 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2025-01-10 13:51:58,661 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:58,661 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:58,661 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:58,662 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:58,662 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:51:58,662 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:51:58,666 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:51:59,394 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2025-01-10 13:52:01,799 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:52:01,799 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:52:01,799 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:52:01,799 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:52:01,800 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:52:01,800 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:52:01,806 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 13:52:02,357 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2025-01-10 13:52:04,927 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:52:04,927 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:52:04,928 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:52:04,928 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:52:04,928 DEBUG STREAM b'IHDR' 16 13
+2025-01-10 13:52:04,928 DEBUG STREAM b'IDAT' 41 65536
+2025-01-10 13:52:04,933 INFO Найден макет: 'Восемь фото, две ТТ'
+2025-01-10 13:52:04,936 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,936 ERROR Не удалось добавить изображение 1 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,936 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,936 ERROR Не удалось добавить изображение 2 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,937 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,937 ERROR Не удалось добавить изображение 3 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,937 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,937 ERROR Не удалось добавить изображение 4 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,937 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,937 ERROR Не удалось добавить изображение 5 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,938 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,938 ERROR Не удалось добавить изображение 6 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,938 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,938 ERROR Не удалось добавить изображение 7 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:04,938 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 13:52:04,938 ERROR Не удалось добавить изображение 8 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 13:52:07,300 INFO Презентация успешно создана!
+2025-01-10 14:02:36,637 INFO Serving on http://127.0.0.1:5000
+2025-01-10 14:02:46,333 INFO Найден макет: 'Обложка темно-синяя'
+2025-01-10 14:02:46,337 INFO Найден макет: 'ФИО ТП'
+2025-01-10 14:02:46,340 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:02:46,343 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:02:46,797 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2025-01-10 14:02:47,033 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:02:47,037 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:02:47,459 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2025-01-10 14:02:47,766 INFO Найден макет: 'Одно фото, три ТТ'
+2025-01-10 14:02:47,770 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:02:48,192 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2025-01-10 14:02:48,473 INFO Найден макет: 'Два фото, одна ТТ'
+2025-01-10 14:02:48,475 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:02:48,783 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2025-01-10 14:02:49,016 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:02:49,381 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2025-01-10 14:02:49,591 INFO Найден макет: 'Два фото, две ТТ'
+2025-01-10 14:02:49,594 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:50,107 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2025-01-10 14:02:50,618 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:51,028 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2025-01-10 14:02:51,560 INFO Найден макет: 'Два фото, четыре ТТ'
+2025-01-10 14:02:51,564 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:52,119 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2025-01-10 14:02:52,573 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:02:52,883 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2025-01-10 14:02:53,120 INFO Найден макет: 'Четыре фото, две ТТ'
+2025-01-10 14:02:53,124 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:53,540 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2025-01-10 14:02:54,052 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:54,655 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2025-01-10 14:02:55,127 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:55,649 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2025-01-10 14:02:56,130 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:56,664 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2025-01-10 14:02:57,122 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2025-01-10 14:02:57,126 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:57,656 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2025-01-10 14:02:58,093 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:58,622 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2025-01-10 14:02:59,057 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:02:59,685 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2025-01-10 14:03:00,153 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:03:00,642 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2025-01-10 14:03:01,116 INFO Найден макет: 'Восемь фото, две ТТ'
+2025-01-10 14:03:01,119 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,119 ERROR Не удалось добавить изображение 1 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,120 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,120 ERROR Не удалось добавить изображение 2 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,120 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,120 ERROR Не удалось добавить изображение 3 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,120 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,120 ERROR Не удалось добавить изображение 4 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,121 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,121 ERROR Не удалось добавить изображение 5 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,121 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,121 ERROR Не удалось добавить изображение 6 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,121 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,121 ERROR Не удалось добавить изображение 7 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,122 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:03:01,122 ERROR Не удалось добавить изображение 8 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:03:01,224 INFO Презентация успешно создана!
+2025-01-10 14:04:49,308 INFO Serving on http://127.0.0.1:5000
+2025-01-10 14:04:51,512 INFO Найден макет: 'Обложка темно-синяя'
+2025-01-10 14:04:51,515 INFO Найден макет: 'ФИО ТП'
+2025-01-10 14:04:51,517 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:04:51,521 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:04:51,828 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2025-01-10 14:04:52,058 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:04:52,061 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:04:52,364 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2025-01-10 14:04:52,675 INFO Найден макет: 'Одно фото, три ТТ'
+2025-01-10 14:04:52,679 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:04:53,004 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2025-01-10 14:04:53,307 INFO Найден макет: 'Два фото, одна ТТ'
+2025-01-10 14:04:53,310 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:04:53,610 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2025-01-10 14:04:53,857 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:04:54,155 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2025-01-10 14:04:54,369 INFO Найден макет: 'Два фото, две ТТ'
+2025-01-10 14:04:54,372 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:04:54,780 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2025-01-10 14:04:55,254 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:04:55,674 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2025-01-10 14:04:56,224 INFO Найден макет: 'Два фото, четыре ТТ'
+2025-01-10 14:04:56,228 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:04:56,637 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2025-01-10 14:04:57,145 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:04:57,513 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2025-01-10 14:04:57,739 INFO Найден макет: 'Четыре фото, две ТТ'
+2025-01-10 14:04:57,742 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:04:58,251 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2025-01-10 14:04:58,772 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:04:59,174 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2025-01-10 14:04:59,667 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:05:00,071 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2025-01-10 14:05:00,578 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:05:00,989 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2025-01-10 14:05:01,503 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2025-01-10 14:05:01,507 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:05:01,915 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2025-01-10 14:05:02,376 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:05:02,795 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2025-01-10 14:05:03,301 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:05:03,722 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2025-01-10 14:05:04,183 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:05:04,591 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2025-01-10 14:05:05,053 INFO Найден макет: 'Восемь фото, две ТТ'
+2025-01-10 14:05:05,056 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,056 ERROR Не удалось добавить изображение 1 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,057 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,057 ERROR Не удалось добавить изображение 2 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,057 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,057 ERROR Не удалось добавить изображение 3 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,057 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,057 ERROR Не удалось добавить изображение 4 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,058 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,058 ERROR Не удалось добавить изображение 5 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,058 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,058 ERROR Не удалось добавить изображение 6 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,058 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,059 ERROR Не удалось добавить изображение 7 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,059 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:05:05,059 ERROR Не удалось добавить изображение 8 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:05:05,249 INFO Презентация успешно создана!
+2025-01-10 14:07:47,127 INFO Serving on http://127.0.0.1:5000
+2025-01-10 14:11:26,564 INFO Serving on http://127.0.0.1:5000
+2025-01-10 14:11:29,166 INFO Найден макет: 'Обложка темно-синяя'
+2025-01-10 14:11:29,169 INFO Найден макет: 'ФИО ТП'
+2025-01-10 14:11:29,171 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:11:29,175 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:11:29,483 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2025-01-10 14:11:29,696 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:11:29,700 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:11:30,018 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2025-01-10 14:11:30,381 INFO Найден макет: 'Одно фото, три ТТ'
+2025-01-10 14:11:30,385 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:11:30,691 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2025-01-10 14:11:30,966 INFO Найден макет: 'Два фото, одна ТТ'
+2025-01-10 14:11:30,969 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:11:31,336 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2025-01-10 14:11:31,643 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:11:31,942 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2025-01-10 14:11:32,146 INFO Найден макет: 'Два фото, две ТТ'
+2025-01-10 14:11:32,149 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:32,930 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2025-01-10 14:11:33,457 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:33,870 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2025-01-10 14:11:34,485 INFO Найден макет: 'Два фото, четыре ТТ'
+2025-01-10 14:11:34,489 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:34,906 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2025-01-10 14:11:35,414 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:11:35,717 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2025-01-10 14:11:35,939 INFO Найден макет: 'Четыре фото, две ТТ'
+2025-01-10 14:11:35,943 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:36,345 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2025-01-10 14:11:36,854 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:37,274 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2025-01-10 14:11:37,835 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:38,249 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2025-01-10 14:11:38,739 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:39,165 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2025-01-10 14:11:39,734 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2025-01-10 14:11:39,738 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:40,145 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2025-01-10 14:11:40,625 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:41,043 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2025-01-10 14:11:41,527 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:41,942 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2025-01-10 14:11:42,436 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:11:42,846 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2025-01-10 14:11:43,379 INFO Найден макет: 'Восемь фото, две ТТ'
+2025-01-10 14:11:43,382 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,382 ERROR Не удалось добавить изображение 1 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,383 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,383 ERROR Не удалось добавить изображение 2 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,383 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,383 ERROR Не удалось добавить изображение 3 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,383 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,383 ERROR Не удалось добавить изображение 4 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,384 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,384 ERROR Не удалось добавить изображение 5 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,384 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,384 ERROR Не удалось добавить изображение 6 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,384 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,384 ERROR Не удалось добавить изображение 7 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,385 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:11:43,385 ERROR Не удалось добавить изображение 8 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:11:43,920 INFO Презентация успешно создана!
+2025-01-10 14:17:47,060 INFO Serving on http://127.0.0.1:5000
+2025-01-10 14:17:49,552 INFO Найден макет: 'Обложка темно-синяя'
+2025-01-10 14:17:49,555 INFO Найден макет: 'ФИО ТП'
+2025-01-10 14:17:49,557 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:17:49,561 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:17:50,185 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/1732a3a2-39fa-4fd6-83e7-1c4b4bf4cf30.jpg HTTP/11" 200 268476
+2025-01-10 14:17:50,410 INFO Найден макет: 'Одно фото, две ТТ'
+2025-01-10 14:17:50,413 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:17:50,726 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/a499be7a-885c-4b5f-816e-9c93533fcb08.jpg HTTP/11" 200 521275
+2025-01-10 14:17:51,085 INFO Найден макет: 'Одно фото, три ТТ'
+2025-01-10 14:17:51,088 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:17:51,392 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/07/920f6120-ec20-4aa2-9c9b-57677bd04d92.jpg HTTP/11" 200 527601
+2025-01-10 14:17:51,661 INFO Найден макет: 'Два фото, одна ТТ'
+2025-01-10 14:17:51,664 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:17:51,976 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/094d06bb-fbe8-4339-8f36-be9484388157.jpg HTTP/11" 200 347184
+2025-01-10 14:17:52,223 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:17:52,523 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/3b7da3d8-9d37-4a2f-9a7c-157436c4bdd5.jpg HTTP/11" 200 247364
+2025-01-10 14:17:52,721 INFO Найден макет: 'Два фото, две ТТ'
+2025-01-10 14:17:52,724 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:53,260 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/1_8_88_6_90_1733733664 HTTP/11" 200 1291543
+2025-01-10 14:17:53,875 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:54,458 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/10462988-e419-4875-b7bf-1def035751a9/2_21_89_6_90_1733733666 HTTP/11" 200 1343515
+2025-01-10 14:17:54,994 INFO Найден макет: 'Два фото, четыре ТТ'
+2025-01-10 14:17:54,999 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:55,423 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/77ac683f-6f56-4497-a043-158a1f2eadb0/1_18_90_6_90_1733746704 HTTP/11" 200 1106246
+2025-01-10 14:17:55,978 DEBUG Starting new HTTPS connection (1): 0xb6a829f32d.cloud.smartmerch.it:443
+2025-01-10 14:17:56,287 DEBUG https://0xb6a829f32d.cloud.smartmerch.it:443 "GET /2024/12/09/f9ac0c95-1a4c-40ed-8791-8d2603069d3c.jpg HTTP/11" 200 315322
+2025-01-10 14:17:56,516 INFO Найден макет: 'Четыре фото, две ТТ'
+2025-01-10 14:17:56,520 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:56,929 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/1_0_88_6_90_1733770381 HTTP/11" 200 1316788
+2025-01-10 14:17:57,472 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:57,873 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/2_6_87_6_90_1733770390 HTTP/11" 200 1505479
+2025-01-10 14:17:58,397 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:58,812 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/3_4_89_6_90_1733770400 HTTP/11" 200 1186483
+2025-01-10 14:17:59,366 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:17:59,783 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/beeac725-2ad7-41ad-84c5-f94708b3bf20/4_9_87_6_90_1733770405 HTTP/11" 200 1210841
+2025-01-10 14:18:00,323 INFO Найден макет: 'Четыре фото, четыре ТТ'
+2025-01-10 14:18:00,327 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:18:00,745 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/1_6_90_6_90_1733770092 HTTP/11" 200 1113516
+2025-01-10 14:18:01,285 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:18:01,693 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/8852bc1b-d516-49d7-8a65-77499cbf3a07/2_18_90_6_90_1733770094 HTTP/11" 200 1077503
+2025-01-10 14:18:02,214 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:18:02,628 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/1_4_89_6_90_1733745338 HTTP/11" 200 1019811
+2025-01-10 14:18:03,129 DEBUG Starting new HTTPS connection (1): storage.googleapis.com:443
+2025-01-10 14:18:03,684 DEBUG https://storage.googleapis.com:443 "GET /sm-beer-cg-cs-ru-0x11f9e8676d-ew1-upload/541fd527-1680-4b72-8e66-f5187e192de7/2_22_91_6_90_1733745342 HTTP/11" 200 1089575
+2025-01-10 14:18:04,184 INFO Найден макет: 'Восемь фото, две ТТ'
+2025-01-10 14:18:04,187 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,187 ERROR Не удалось добавить изображение 1 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,187 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,187 ERROR Не удалось добавить изображение 2 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,188 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,188 ERROR Не удалось добавить изображение 3 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,188 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,188 ERROR Не удалось добавить изображение 4 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,188 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,188 ERROR Не удалось добавить изображение 5 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,189 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,189 ERROR Не удалось добавить изображение 6 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,189 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,189 ERROR Не удалось добавить изображение 7 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,189 ERROR Ошибка при добавлении изображения 'C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\Ссылка': [Errno 2] No such file or directory: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Ссылка'
+2025-01-10 14:18:04,189 ERROR Не удалось добавить изображение 8 на слайд с макетом 'Восемь фото, две ТТ'.
+2025-01-10 14:18:04,716 INFO Презентация успешно создана!
+2025-01-20 13:39:29,057 INFO Serving on http://127.0.0.1:5000
+2025-01-20 13:40:22,272 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:32:20,399 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:36:32,282 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:40:23,337 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:42:36,077 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:45:26,089 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:53:43,967 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:57:21,838 INFO Serving on http://127.0.0.1:5000
+2025-01-29 11:59:39,646 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:29:52,629 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:30:46,498 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:32:22,317 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:43:36,992 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:46:01,359 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:48:41,279 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:50:06,198 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:53:39,847 INFO Serving on http://127.0.0.1:5000
+2025-01-29 12:58:39,082 INFO Serving on http://127.0.0.1:5000
+2025-01-29 13:00:31,824 INFO Serving on http://127.0.0.1:5000
+2025-01-29 13:02:54,876 INFO Serving on http://127.0.0.1:5000
+2025-01-29 13:03:29,889 INFO Serving on http://127.0.0.1:5000
+2025-01-29 14:04:06,394 INFO Serving on http://127.0.0.1:5000
+2025-01-29 14:19:22,201 INFO Serving on http://127.0.0.1:5000
+2025-01-29 14:20:40,260 INFO Serving on http://127.0.0.1:5000
+2025-01-29 14:22:37,577 INFO Serving on http://127.0.0.1:5000
+2025-01-29 15:47:59,251 INFO Serving on http://127.0.0.1:5000
+2025-01-30 11:35:14,778 INFO Serving on http://127.0.0.1:5000
+2025-01-30 11:46:05,109 INFO Serving on http://127.0.0.1:5000
+2025-01-30 11:49:52,670 INFO Serving on http://127.0.0.1:5000
+2025-01-30 11:50:37,048 INFO Serving on http://127.0.0.1:5000
+2025-01-30 11:50:51,833 ERROR Ошибка при обновлении строки
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 836, in update_row
+    df.to_excel(EXCEL_FILE, index=False)
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\generic.py", line 2417, in to_excel
+    formatter.write(
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+             ^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\excel\_xlsxwriter.py", line 204, in __init__
+    super().__init__(
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\excel\_base.py", line 1246, in __init__
+    self._handles = get_handle(
+                    ^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Andrei\\PycharmProjects\\Форма отправки в эксель\\Данные для презентации\\data.xlsx'
+2025-01-30 11:56:22,293 INFO Serving on http://127.0.0.1:5000
+2025-01-31 12:49:16,876 INFO Serving on http://127.0.0.1:5000
+2025-01-31 13:00:26,812 INFO Serving on http://127.0.0.1:5000
+2025-01-31 13:17:59,957 INFO Serving on http://127.0.0.1:5000
+2025-01-31 13:18:06,323 ERROR Ошибка при загрузке данных
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 711, in view_data
+    data = df[[
+           ^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Users\Andrei\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Influence'] not in index"
+2025-02-11 12:44:39,105 INFO Serving on http://127.0.0.1:5000
+2025-02-11 12:53:28,984 INFO Serving on http://127.0.0.1:5000
+2025-02-11 13:01:05,297 INFO Serving on http://127.0.0.1:5000
+2025-04-15 11:13:11,498 INFO Serving on http://127.0.0.1:5000
+2025-04-15 11:39:28,996 INFO Serving on http://127.0.0.1:5000
+2025-04-15 11:46:33,830 INFO Serving on http://127.0.0.1:5000
+2025-04-15 11:48:12,425 INFO Serving on http://127.0.0.1:5000
+2025-06-26 06:43:31,003 INFO Serving on http://127.0.0.1:5000
+2025-06-26 08:44:53,629 INFO Serving on http://127.0.0.1:5000
+2025-06-29 18:31:59,449 INFO Serving on http://127.0.0.1:5000
+2025-06-29 19:10:20,152 INFO Serving on http://127.0.0.1:5000
+2025-06-29 19:11:40,313 ERROR Ошибка при сохранении данных
+Traceback (most recent call last):
+  File "C:\Users\Andrei\PycharmProjects\Форма отправки в эксель\app.py", line 687, in form
+    df_summary.to_excel(SUMMARY_FILE, index=False)
+                         ^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'mrt_code'
+2025-06-29 19:12:47,873 INFO Serving on http://127.0.0.1:5000
+2025-12-05 13:23:00,380 INFO Serving on http://127.0.0.1:5000
+2025-12-05 13:23:39,329 INFO Serving on http://127.0.0.1:5000

@@ -1,0 +1,373 @@
+{% extends "base.html" %}
+
+{% block title %}Просмотр данных по манипуляциям{% endblock %}
+
+{% block content %}
+<a href="/" class="back-btn">Назад</a>
+
+
+<button onclick="toggleColumnSettings()" class="settings-btn">Настроить колонки</button>
+
+<div id="columnSettings" class="modal">
+    <div class="modal-content">
+        <h3>Настройка видимости колонок</h3>
+        <div id="columnCheckboxes">
+        </div>
+        <div class="modal-buttons">
+            <button onclick="applyColumnSettings()" class="apply-btn">Применить</button>
+            <button onclick="closeColumnSettings()" class="close-btn">Закрыть</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="table-wrapper">
+    <table id="dataTable">
+        <thead>
+            <tr>
+                <th>ТП/СПП</th>
+                <th>Вид манипуляции</th>
+                <th>Фото в ТТ №1</th>
+                <th>Фото в ТТ №2</th>
+                <th>Фото в ТТ №3</th>
+                <th>Фото в ТТ №4</th>
+                <th>Фото в ТТ №5</th>
+                <th>Фото в ТТ №6</th>
+                <th>Фото в ТТ №7</th>
+                <th>Фото в ТТ №8</th>
+                <th>Информация о ТТ №1</th>
+                <th>Информация о ТТ №2</th>
+                <th>Информация о ТТ №3</th>
+                <th>Информация о ТТ №4</th>
+                <th>Комментарий</th>
+                <th>Нужно найти второй случай</th>
+                <th>Макет</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr data-index="{{ loop.index0 }}">
+                <td class="editable">{{ row['ТП/СПП'] }}</td>
+                <td class="editable">{{ row['Вид манипуляции'] }}</td>
+                {% for i in range(1, 9) %}
+                <td class="editable photo-cell">
+                    {% set photo_key = 'Фото в ТТ №' ~ i %}
+                    {% if row[photo_key] and row[photo_key]|string and 'http' in row[photo_key]|string %}
+                        <a href="{{ row[photo_key] }}" class="photo-link" target="_blank" data-original-url="{{ row[photo_key]}}">Ссылка</a>
+                    {% else %}
+                        {{ row[photo_key] }}
+                    {% endif %}
+                </td>
+                {% endfor %}
+                <td class="editable">{{ row['Информация о ТТ №1'] }}</td>
+                <td class="editable">{{ row['Информация о ТТ №2'] }}</td>
+                <td class="editable">{{ row['Информация о ТТ №3'] }}</td>
+                <td class="editable">{{ row['Информация о ТТ №4'] }}</td>
+                <td class="editable">{{ row['Комментарий'] }}</td>
+                <td>
+                    <input type="checkbox"
+                           data-index="{{ loop.index0 }}"
+                           class="toggle-second-case"
+                           {% if row['Нужно найти второй случай'] == True %}checked{% endif %}>
+                </td>
+                <td class="editable">{{ row['Макет'] }}</td>
+                <td class="action-buttons">
+                    <button class="edit-btn" onclick="editRow(this)">Изменить</button>
+                    <button class="save-btn" onclick="saveRow(this)" style="display: none;">Сохранить</button>
+                    <form action="{{ url_for('delete_row', index=loop.index0) }}" method="post"
+                          onsubmit="return confirm('Вы уверены, что хотите удалить эту запись?');"
+                          style="display: inline;">
+                        <button type="submit" class="delete-btn">Удалить</button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+<div class="table-summary">
+    Итого ТП/СПП: <span id="totalCount">{{ data|length }}</span>
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='edit_table_view_data.js') }}"></script>
+
+<script>
+// Настройки колонок
+const defaultHiddenColumns = ["Фото в ТТ №5", "Фото в ТТ №6", "Фото в ТТ №7", "Фото в ТТ №8"];
+
+function toggleColumnSettings() {
+    const modal = document.getElementById('columnSettings');
+    const columnCheckboxes = document.getElementById('columnCheckboxes');
+    columnCheckboxes.innerHTML = '';
+
+    const table = document.getElementById('dataTable');
+    const headers = Array.from(table.getElementsByTagName('th'));
+
+    headers.forEach((header, index) => {
+        const div = document.createElement('div');
+        const checkbox = document.createElement('input');
+        checkbox.type = 'checkbox';
+        checkbox.id = `col_${index}`;
+        checkbox.checked = !header.style.display || header.style.display !== 'none';
+
+        const label = document.createElement('label');
+        label.htmlFor = `col_${index}`;
+        label.textContent = header.textContent;
+
+        div.appendChild(checkbox);
+        div.appendChild(label);
+        columnCheckboxes.appendChild(div);
+    });
+
+    modal.style.display = 'block';
+}
+
+function applyColumnSettings() {
+    const table = document.getElementById('dataTable');
+    const headers = Array.from(table.getElementsByTagName('th'));
+
+    headers.forEach((header, index) => {
+        const checkbox = document.getElementById(`col_${index}`);
+        const display = checkbox.checked ? '' : 'none';
+        header.style.display = display;
+
+        const cells = table.getElementsByTagName('tr');
+        Array.from(cells).forEach(row => {
+            const cell = row.cells[index];
+            if (cell) {
+                cell.style.display = display;
+            }
+        });
+    });
+
+    closeColumnSettings();
+}
+
+function closeColumnSettings() {
+    document.getElementById('columnSettings').style.display = 'none';
+}
+
+// При загрузке страницы скрываем колонки по умолчанию
+window.addEventListener('DOMContentLoaded', function() {
+    const table = document.getElementById('dataTable');
+    const headers = Array.from(table.getElementsByTagName('th'));
+
+    headers.forEach((header, index) => {
+        if (defaultHiddenColumns.includes(header.textContent)) {
+            header.style.display = 'none';
+            const cells = table.getElementsByTagName('tr');
+            Array.from(cells).forEach(row => {
+                const cell = row.cells[index];
+                if (cell) {
+                    cell.style.display = 'none';
+                }
+            });
+        }
+    });
+});
+</script>
+
+<script>
+// Функция для обновления координат изображений при смене макета
+function updateLayoutCoordinates(row, layout) {
+    // Объект с координатами для разных макетов
+    const layoutCoordinates = {
+        'Одно фото, одна ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 3,
+            'Image1Height': 5
+        },
+        'Одно фото, две ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 3,
+            'Image1Height': 5
+        },
+        'Одно фото, три ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 3,
+            'Image1Height': 5
+        },
+        'Два фото, одна ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 3,
+            'Image1Height': 5,
+            'Image2Left': 4.2,
+            'Image2Top': 2,
+            'Image2Width': 3,
+            'Image2Height': 5
+        },
+        'Два фото, две ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 3,
+            'Image1Height': 5,
+            'Image2Left': 4.2,
+            'Image2Top': 2,
+            'Image2Width': 3,
+            'Image2Height': 5
+        },
+        'Два фото, четыре ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 3,
+            'Image1Height': 4,
+            'Image2Left': 7,
+            'Image2Top': 2,
+            'Image2Width': 3,
+            'Image2Height': 4
+        },
+        'Четыре фото, две ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 2,
+            'Image1Width': 2,
+            'Image1Height': 4,
+            'Image2Left': 3.1,
+            'Image2Top': 2,
+            'Image2Width': 2,
+            'Image2Height': 4,
+            'Image3Left': 5.3,
+            'Image3Top': 2,
+            'Image3Width': 2,
+            'Image3Height': 4,
+            'Image4Left': 7.4,
+            'Image4Top': 2,
+            'Image4Width': 2,
+            'Image4Height': 4
+        },
+        'Четыре фото, четыре ТТ': {
+            'Image1Left': 0.5,
+            'Image1Top': 1.3,
+            'Image1Width': 2.5,
+            'Image1Height': 4,
+            'Image2Left': 3.2,
+            'Image2Top': 1.3,
+            'Image2Width': 2.5,
+            'Image2Height': 4,
+            'Image3Left': 5.9,
+            'Image3Top': 1.3,
+            'Image3Width': 2.5,
+            'Image3Height': 4,
+            'Image4Left': 8.6,
+            'Image4Top': 1.3,
+            'Image4Width': 2.5,
+            'Image4Height': 4
+        },
+        'Восемь фото, две ТТ': {
+            'Image1Left': 1,
+            'Image1Top': 1.9,
+            'Image1Width': 2,
+            'Image1Height': 2,
+            'Image2Left': 3.3,
+            'Image2Top': 1.9,
+            'Image2Width': 2,
+            'Image2Height': 2,
+            'Image3Left': 1,
+            'Image3Top': 4,
+            'Image3Width': 2,
+            'Image3Height': 2,
+            'Image4Left': 3.3,
+            'Image4Top': 4,
+            'Image4Width': 2,
+            'Image4Height': 2,
+            'Image5Left': 6,
+            'Image5Top': 1.9,
+            'Image5Width': 2,
+            'Image5Height': 2,
+            'Image6Left': 8.3,
+            'Image6Top': 1.9,
+            'Image6Width': 2,
+            'Image6Height': 2,
+            'Image7Left': 6,
+            'Image7Top': 4,
+            'Image7Width': 2,
+            'Image7Height': 2,
+            'Image8Left': 8.3,
+            'Image8Top': 4,
+            'Image8Width': 2,
+            'Image8Height': 2
+        }
+    };
+
+    // Наблюдаем за изменениями ячейки с макетом
+    const layoutCell = row.querySelector('.editable:nth-child(17)'); // ячейка с макетом
+    const currentLayout = layoutCell.textContent.trim();
+
+    // Если макет изменился, обновляем координаты
+    if (currentLayout !== layout &&layoutCoordinates[currentLayout]) {
+        const coordinates = layoutCoordinates[currentLayout];
+        const index = row.dataset.index;
+
+        // Собираем все текущие данные строки
+        const data = {
+            'ТП/СПП': row.querySelector('.editable:nth-child(1)').textContent.trim(),
+            'Вид манипуляции': row.querySelector('.editable:nth-child(2)').textContent.trim(),
+            'Фото в ТТ №1': getPhotoValue(row.querySelector('.editable:nth-child(3)')),
+            'Фото в ТТ №2': getPhotoValue(row.querySelector('.editable:nth-child(4)')),
+            'Фото в ТТ №3': getPhotoValue(row.querySelector('.editable:nth-child(5)')),
+            'Фото в ТТ №4': getPhotoValue(row.querySelector('.editable:nth-child(6)')),
+            'Фото в ТТ №5': getPhotoValue(row.querySelector('.editable:nth-child(7)')),
+            'Фото в ТТ №6': getPhotoValue(row.querySelector('.editable:nth-child(8)')),
+            'Фото в ТТ №7': getPhotoValue(row.querySelector('.editable:nth-child(9)')),
+            'Фото в ТТ №8': getPhotoValue(row.querySelector('.editable:nth-child(10)')),
+            'Информация о ТТ №1': row.querySelector('.editable:nth-child(11)').textContent.trim(),
+            'Информация о ТТ №2': row.querySelector('.editable:nth-child(12)').textContent.trim(),
+            'Информация о ТТ №3': row.querySelector('.editable:nth-child(13)').textContent.trim(),
+            'Информация о ТТ №4': row.querySelector('.editable:nth-child(14)').textContent.trim(),
+            'Комментарий': row.querySelector('.editable:nth-child(15)').textContent.trim(),
+            'Макет': currentLayout,
+            'Нужно найти второй случай': row.querySelector('.toggle-second-case').checked,
+            ...coordinates
+        };
+
+        // Отправляем обновленные данные на сервер
+        fetch(/update_row/${index}, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(data)
+        })
+        .then(response => response.json())
+        .then(result => {
+            if (result.status === 'success') {
+                console.log('Координаты фотографий обновлены успешно!');
+            } else {
+                console.error('Ошибка при обновлении координат:', result.message);
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+    }
+}
+
+// Добавляем слушатель изменений для всех ячеек с макетом
+document.addEventListener('DOMContentLoaded', function() {
+    const rows = document.querySelectorAll('tr[data-index]');
+    rows.forEach(row => {
+        const layoutCell = row.querySelector('.editable:nth-child(17)');
+        if (layoutCell) {
+            // Сохраняем исходный макет
+            row.dataset.originalLayout = layoutCell.textContent.trim();
+
+            // Следим за изменениями при выходе из режима редактирования
+            layoutCell.addEventListener('blur', function() {
+                const newLayout = this.textContent.trim();
+                if (newLayout !== row.dataset.originalLayout) {
+                    updateLayoutCoordinates(row, row.dataset.originalLayout);
+                    row.dataset.originalLayout = newLayout;
+                }
+            });
+        }
+    });
+});
+</script>
+
+{% endblock %}

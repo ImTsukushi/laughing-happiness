@@ -1,0 +1,7 @@
+Flask
+pandas
+python-pptx
+openpyxl
+requests
+Pillow
+waitress

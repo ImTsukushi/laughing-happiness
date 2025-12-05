@@ -1,0 +1,322 @@
+
+{% extends "base.html" %}
+
+{% block head %}
+{{ super() }}
+<script src="{{ url_for('static', filename='form.js') }}"></script>
+{% endblock %}
+
+{% block title %}Форма ввода данных{% endblock %}
+
+{% block content %}
+<h1>Введите данные</h1>
+
+{% if message %}
+<div class="message {% if 'Ошибка' in message %}error{% else %}success{% endif %}">
+    {{ message }}
+</div>
+{% endif %}
+
+<!-- Все кнопки в одном блоке -->
+<div class="button-group">
+    <form method="post" style="display: inline;">
+        <button type="submit" name="create_presentation" value="create" class="create-btn">Создать презентацию</button>
+    </form>
+
+    <form method="post" style="display: inline;">
+        <button type="submit" name="continue_presentation" value="continue" class="create-btn">Продолжить презентацию</button>
+    </form>
+
+    <form action="{{ url_for('view_data') }}" method="get" style="display: inline;">
+        <button type="submit" class="view-btn">Посмотреть данные по манипуляциям</button>
+    </form>
+
+    <form action="{{ url_for('view_summary') }}" method="get" style="display: inline;">
+        <button type="submit" class="view-btn">Посмотреть сводную таблицу</button>
+    </form>
+</div>
+
+<!-- Основная форма для ввода данных -->
+<form method="post" enctype="multipart/form-data">
+    <!-- Данные для сводной таблицы -->
+    <fieldset>
+        <legend>
+            Данные для сводной таблицы
+            <button type="button" class="toggle-btn">▼</button>
+        </legend>
+        <div class="fieldset-content">
+            <div>
+                {% set years = [2025, 2026] %}
+                <label for="year">Год:</label>
+                <select id="year" name="year">
+                    {% for y in years %}
+                    <option value="{{ y }}">{{ y }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div>
+                <label for="month">Месяц:</label>
+                <select id="month" name="month">
+                    <option value="Январь">Январь</option>
+                    <option value="Февраль">Февраль</option>
+                    <option value="Март">Март</option>
+                    <option value="Апрель">Апрель</option>
+                    <option value="Май">Май</option>
+                    <option value="Июнь">Июнь</option>
+                    <option value="Июль">Июль</option>
+                    <option value="Август">Август</option>
+                    <option value="Сентябрь">Сентябрь</option>
+                    <option value="Октябрь">Октябрь</option>
+                    <option value="Ноябрь">Ноябрь</option>
+                    <option value="Декабрь">Декабрь</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="division">Дивизион:</label>
+                <select id="division" name="division">
+                    <option value="Северо-Запад">Северо-Запад</option>
+                    <option value="Москва-Центр">Москва-Центр</option>
+                    <option value="Юг">Юг</option>
+                    <option value="Урал-Поволжье">Урал-Поволжье</option>
+                    <option value="Сибирь и ДВ">Сибирь и ДВ</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="op">ОП:</label>
+                <select id="op" name="op"></select>
+            </div>
+
+            <div>
+                <label for="rg_tp_code">Код РГТП:</label>
+                <input type="text" id="rg_tp_code" name="rg_tp_code">
+            </div>
+
+            <div>
+                <label for="rg_tp">РГТП:</label>
+                <input type="text" id="rg_tp" name="rg_tp" required placeholder="ФИО">
+            </div>
+
+            <div>
+                <label for="tp_code">Код ТП:</label>
+                <input type="text" id="tp_code" name="tp_code">
+            </div>
+
+            <div>
+                <label for="tp">ТП:</label>
+                <input type="text" id="tp" name="tp" required placeholder="ФИО">
+            </div>
+
+            <div>
+                <label for="manipulation_type">Вид манипуляции:</label>
+                <select id="manipulation_type" name="manipulation_type">
+                    <option value="Дублирование фотографий в разные или одинаковые сцены в рамках одного визита">
+                        Дублирование фотографий в разные или одинаковые сцены в рамках одного визита
+                    </option>
+                    <option value="Фотографирование одной ТТ в последующие визиты. Дублирование данных в разных ТТ">
+                        Фотографирование одной ТТ в последующие визиты. Дублирование данных в разных ТТ
+                    </option>
+                    <option value="Фотографии с плакатов, экранов телефона/планшета и т.п.">
+                        Фотографии с плакатов, экранов телефона/планшета и т.п.
+                    </option>
+                    <option value="Фотографирование тех SKU, которых нет в продаже в данной Торговой Точке">
+                        Фотографирование тех SKU, которых нет в продаже в данной Торговой Точке
+                    </option>
+                    <option value="Отсутствие фотографий (некорректные фотографии, неполные) ХО конкурентов и/или стеллажей с конкурентами">
+                        Отсутствие фотографий (некорректные фотографии, неполные) ХО конкурентов и/или стеллажей с конкурентами
+                    </option>
+                    <option value="Фотографирование ХО конкурентов с закрытыми дверьми и бликами на стеклах или с неудачного ракурса и т.д. для искусственного завышения доли полки">
+                        Фотографирование ХО конкурентов с закрытыми дверьми и бликами на стеклах или с неудачного ракурса и т.д. для искусственного завышения доли полки
+                    </option>
+                    <option value="Выкладка продукции ПК Балтика первым рядом без загрузки перед продукцией конкурентов">
+                        Выкладка продукции ПК Балтика первым рядом без загрузки перед продукцией конкурентов
+                    </option>
+                    <option value="Некорректное занесение данных (через фотораспознавание) по ХО Балтика/ХО Сети - 1-2-3 полки в отдельную сцену без общего фото ХО полностью">
+                        Некорректное занесение данных (через фотораспознавание) по ХО Балтика/ХО Сети - 1-2-3 полки в отдельную сцену без общего фото ХО полностью
+                    </option>
+                    <option value="Манипуляция с Бренд блоком">
+                        Манипуляция с Бренд блоком
+                    </option>
+                    <option value="Нарушение правил фотографирования с целью (повлекшее) увеличения доли полки">
+                        Нарушение правил фотографирования с целью (повлекшее) увеличения доли полки
+                    </option>
+                </select>
+            </div>
+
+            <div>
+                <label for="influence">Влияние:</label>
+                <select id="influence" name="influence">
+                    <option value="Картина успеха">Картина успеха (FIT)</option>
+                    <option value="Дистрибуция">Дистрибуция</option>
+                </select>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- Данные для презентации -->
+    <fieldset>
+        <legend>
+            Данные для презентации
+            <button type="button" class="toggle-btn">▼</button>
+        </legend>
+
+        <div class="fieldset-content">
+
+            <div>
+                <label for="layout">Выбор макета:</label>
+                <select id="layout" name="layout">
+                    <option value="">-- Выберите макет --</option>
+                    <option value="Одно фото, одна ТТ">Одно фото, одна ТТ</option>
+                    <option value="Одно фото, две ТТ">Одно фото, две ТТ</option>
+                    <option value="Одно фото, три ТТ">Одно фото, три ТТ</option>
+                    <option value="Два фото, одна ТТ">Два фото, одна ТТ</option>
+                    <option value="Два фото, две ТТ">Два фото, две ТТ</option>
+                    <option value="Два фото, четыре ТТ">Два фото, четыре ТТ</option>
+                    <option value="Четыре фото, две ТТ">Четыре фото, две ТТ</option>
+                    <option value="Четыре фото, четыре ТТ">Четыре фото, четыре ТТ</option>
+                    <option value="Восемь фото, две ТТ">Восемь фото, две ТТ</option>
+                </select>
+            </div>
+
+
+            <div class="field-group" id="group-tp-spp">
+                <label for="tp_spp">ТП/СПП:</label>
+                <input type="text" id="tp_spp" name="tp_spp" required placeholder="код (ФИО)">
+            </div>
+
+            <div class="field-group" id="group-photo-tt1">
+                <label for="photo_tt1">Фото в ТТ №1 (ссылка):</label>
+                <input type="text" id="photo_tt1" name="photo_tt1" placeholder="https://example.com/photo1.jpg или путь к файлу">
+                <input type="file" id="photo_tt1_file" name="photo_tt1_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt1" name="rotate_photo_tt1" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt2">
+                <label for="photo_tt2">Фото в ТТ №2 (ссылка):</label>
+                <input type="text" id="photo_tt2" name="photo_tt2" placeholder="https://example.com/photo2.jpg или путь к файлу">
+                <input type="file" id="photo_tt2_file" name="photo_tt2_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt2" name="rotate_photo_tt2" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt3">
+                <label for="photo_tt3">Фото в ТТ №3 (ссылка):</label>
+                <input type="text" id="photo_tt3" name="photo_tt3" placeholder="https://example.com/photo3.jpg или путь к файлу">
+                <input type="file" id="photo_tt3_file" name="photo_tt3_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt3" name="rotate_photo_tt3" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt4">
+                <label for="photo_tt4">Фото в ТТ №4 (ссылка):</label>
+                <input type="text" id="photo_tt4" name="photo_tt4" placeholder="https://example.com/photo4.jpg или путь к файлу">
+                <input type="file" id="photo_tt4_file" name="photo_tt4_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt4" name="rotate_photo_tt4" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt5">
+                <label for="photo_tt5">Фото в ТТ №5 (ссылка):</label>
+                <input type="text" id="photo_tt5" name="photo_tt5" placeholder="https://example.com/photo5.jpg или путь к файлу">
+                <input type="file" id="photo_tt5_file" name="photo_tt5_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt5" name="rotate_photo_tt5" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt6">
+                <label for="photo_tt6">Фото в ТТ №6 (ссылка):</label>
+                <input type="text" id="photo_tt6" name="photo_tt6" placeholder="https://example.com/photo6.jpg или путь к файлу">
+                <input type="file" id="photo_tt6_file" name="photo_tt6_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt6" name="rotate_photo_tt6" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt7">
+                <label for="photo_tt7">Фото в ТТ №7 (ссылка):</label>
+                <input type="text" id="photo_tt7" name="photo_tt7" placeholder="https://example.com/photo7.jpg или путь к файлу">
+                <input type="file" id="photo_tt7_file" name="photo_tt7_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt7" name="rotate_photo_tt7" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-photo-tt8">
+                <label for="photo_tt8">Фото в ТТ №8 (ссылка):</label>
+                <input type="text" id="photo_tt8" name="photo_tt8" placeholder="https://example.com/photo8.jpg или путь к файлу">
+                <input type="file" id="photo_tt8_file" name="photo_tt8_file">
+                <div class="checkbox-wrapper" style="margin-top: 5px;">
+                    <label style="display: inline-flex; align-items: center; font-weight: normal;">
+                        <input type="checkbox" id="rotate_photo_tt8" name="rotate_photo_tt8" style="margin-right: 5px;">
+                        Перевернуть фотографию
+                    </label>
+                </div>
+            </div>
+
+            <div class="field-group" id="group-info-tt1">
+                <label for="info_tt1">Информация о ТТ №1:</label>
+                <textarea id="info_tt1" name="info_tt1" required placeholder="Дата, код ТТ, наименование, адрес"></textarea>
+            </div>
+
+            <div class="field-group" id="group-info-tt2">
+                <label for="info_tt2">Информация о ТТ №2:</label>
+                <textarea id="info_tt2" name="info_tt2" placeholder="Дата, код ТТ, наименование, адрес"></textarea>
+            </div>
+
+            <div class="field-group" id="group-info-tt3">
+                <label for="info_tt2">Информация о ТТ №3:</label>
+                <textarea id="info_tt3" name="info_tt3" placeholder="Дата, код ТТ, наименование, адрес"></textarea>
+            </div>
+
+            <div class="field-group" id="group-info-tt4">
+                <label for="info_tt4">Информация о ТТ №4:</label>
+                <textarea id="info_tt4" name="info_tt4" placeholder="Дата, код ТТ, наименование, адрес"></textarea>
+            </div>
+
+            <div class="field-group" id="group-comment">
+                <label for="comment">Комментарий:</label>
+                <textarea id="comment" name="comment" required placeholder="Информация о 2 случае, иная информация"></textarea>
+            </div>
+
+            <div>
+                <label for="search_second_case">
+                    <input type="checkbox" id="search_second_case" name="search_second_case">
+                    Нужно найти второй случай
+                </label>
+            </div>
+
+        </div>
+    </fieldset>
+
+    <button type="submit" class="submit-btn">Отправить</button>
+</form>
+{% endblock %}
